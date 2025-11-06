@@ -1,0 +1,5 @@
+{
+  "name": "DALIMSS Fee Bot Admin",
+  "description": "An admin panel for Dr. Amrit Lal Ishrat Memorial Sunbeam School (DALIMSS) to manage and send school fee reminders to parents via WhatsApp, with AI-powered message personalization.",
+  "requestFramePermissions": []
+}
