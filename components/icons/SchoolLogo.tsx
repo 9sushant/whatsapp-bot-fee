@@ -1,10 +1,6 @@
 import React from 'react';
-import logoDataUri from '../../logo1 2.png';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 export const SchoolLogo: React.FC<{ className?: string }> = ({ className }) => (
-  <img
-    src={logoDataUri}
-    alt="DALIMSS School Logo"
-    className={className}
-  />
+  <WhatsAppIcon className={className} aria-label="DALIMSS School Logo" />
 );
